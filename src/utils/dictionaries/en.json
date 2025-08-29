@@ -1,0 +1,31 @@
+{
+    "segmentation": "Segmentation",
+    "industry": "Industry",
+    "usecase": "Use Case",
+    "about_us": "About Us",
+    "follow_us": "Follow Us on Social Media",
+    "terms_conditions": "Terms & Conditions",
+    "privacy_policy": "Privacy Policy",
+    "cookie_setting": "Cookie Settings",
+    "try_gears": "Try GEARS",
+    "testimony": ["Since using GEARS, we have successfully increased inventory management efficiency by 40%."],
+
+    "for": "For",
+    "or": "or",
+
+    "sidebar": {
+        "contact_us": {
+            "title": "Submit A Request to Try GEARS for Free",
+            "body": "Fill this out and complete it to submit a request. We'll reach out to you soon.",
+            "button1": "Submit Request",
+            "button2": "Contact Us",
+            "term": "I agree to GEARS collecting, processing, and storing my data following the Privacy Policy."
+        },
+        "usecase": {
+            "title": "Submit Your Use Case Suggestions for GEARS",
+            "body": "Fill this out and complete it to submit your use case suggestions according to your needs. We will reach out to you soon via your registered email.",
+            "button": "Submit Request",
+            "term": "I agree to GEARS collecting, processing, and storing my data following the Privacy Policy."
+        }
+    }
+}

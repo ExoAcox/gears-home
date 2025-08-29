@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Optimalkan Strategi Bisnis Korporasi dengan Insight Geospasial",
+        "subtitle": "Dapatkan solusi mulai dari analisis pasar hingga efisiensi operasional untuk pengambilan keputusan yang tepat berbasis data.",
+        "button1": "Coba GEARS",
+        "button2": "Lihat Use Case"
+    },
+    "description": "GEARS memberikan solusi dan insight bisnis berbasis wilayah untuk mendukung perencanaan kebijakan dan pelayanan dalam mengoptimalkan operasional bisnis Anda.",
+    "usecase": {
+        "title": "Lihat Use Case Penggunaan GEARS",
+        "other": {
+            "desc": "Belum menemukan use case sesuai kebutuhan Anda?",
+            "button": "Kirim Saran"
+        }
+    },
+    "contact_us": {
+        "title": "Dapatkan Kemudahan dalam Penyusunan Strategi Bisnis",
+        "desc": "Coba GEARS sekarang dan dapatkan solusi terbaik untuk bisnis Anda.",
+        "button": "Coba GEARS"
+    }
+}

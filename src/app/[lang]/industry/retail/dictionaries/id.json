@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Kelola Bisnis Retail dengan Solusi Berbasis Geospasial",
+        "subtitle": "Tingkatkan efisiensi proses distribusi, pengalaman pelanggan, dan pengelolaan dengan solusi yang mendukung pertumbuhan bisnis retail.",
+        "button1": "Coba GEARS",
+        "button2": "Lihat Use Case"
+    },
+    "description": "GEARS membantu bisnis retail merancang strategi dan merekomendasikan aktivitas promosi sehingga dapat meningkatkan loyalitas pelanggan dengan analisis data yang akurat.",
+    "usecase": {
+        "title": "Lihat Use Case Penggunaan GEARS",
+        "other": {
+            "desc": "Belum menemukan use case sesuai kebutuhan Anda?",
+            "button": "Kirim Saran"
+        }
+    },
+    "contact_us": {
+        "title": "Kembangkan Bisnis Anda di Industri Retail",
+        "desc": "Coba GEARS sekarang untuk mengelola bisnis retail dengan lebih efisien dan efektif.",
+        "button": "Coba GEARS"
+    }
+}

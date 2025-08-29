@@ -1,0 +1,31 @@
+{
+    "segmentation": "Segmentasi",
+    "industry": "Industri",
+    "usecase": "Penggunaan",
+    "about_us": "Tentang Kami",
+    "follow_us": "Ikuti Kami di Social Media",
+    "terms_conditions": "Syarat & Ketentuan",
+    "privacy_policy": "Kebijakan Privasi",
+    "cookie_setting": "Pengaturan Cookie",
+    "try_gears": "Coba GEARS",
+    "testimony": ["Sejak menggunakan GEARS, kami berhasil meningkatkan efisiensi manajemen inventori hingga 40%."],
+
+    "for": "Untuk",
+    "or": "atau",
+
+    "sidebar": {
+        "contact_us": {
+            "title": "Ajukan Permintaan untuk Coba GEARS Gratis",
+            "body": "Isi dan lengkapi ini untuk ajukan coba gratis. Kami akan segera menghubungi Anda.",
+            "button1": "Kirim Pengajuan",
+            "button2": "Hubungi Kami",
+            "term": "Saya menyetujui GEARS untuk dapat mengumpulkan, memproses, dan menyimpan data saya sesuai Kebijakan Privasi."
+        },
+        "usecase": {
+            "title": "Ajukan Saran Use Case GEARS",
+            "body": "Isi dan lengkapi ini untuk ajukan saran use case sesuai kebutuhan Anda. Kami akan segera menghubungi Anda melalui email terdaftar.",
+            "button": "Kirim Pengajuan",
+            "term": "Saya menyetujui GEARS untuk dapat mengumpulkan, memproses, dan menyimpan data saya sesuai Kebijakan Privasi."
+        }
+    }
+}

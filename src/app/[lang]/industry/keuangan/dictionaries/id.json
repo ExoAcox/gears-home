@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Dapatkan Efisiensi Sistem Keuangan Berbasis Data Geospasial",
+        "subtitle": "Tingkatkan keamanan, otomasi, dan pengelolaan data untuk perbankan, asuransi, serta fintech.",
+        "button1": "Coba GEARS",
+        "button2": "Lihat Use Case"
+    },
+    "description": "GEARS mendukung bisnis perbankan, fintech, dan perusahaan asuransi dengan sustem cloud yang aman untuk otomasi pencatatan transaksi, pelaporan keuangan, analisis data, pengelolaan klaim, serta komunikasi pelanggan.",
+    "usecase": {
+        "title": "Lihat Use Case Penggunaan GEARS",
+        "other": {
+            "desc": "Belum menemukan use case sesuai kebutuhan Anda?",
+            "button": "Kirim Saran"
+        }
+    },
+    "contact_us": {
+        "title": "Kembangkan Bisnis Anda di Industri Keuangan",
+        "desc": "Coba GEARS sekarang untuk meningkatkan keamanan bisnis keuangan Anda.",
+        "button": "Coba GEARS"
+    }
+}

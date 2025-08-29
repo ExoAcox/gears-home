@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Kembangkan Bisnis Anda dengan Solusi Berbasis Geospasial",
+        "subtitle": "Tingkatkan efisiensi dan perluas ekspansi bisnis Anda dengan berbagai solusi berbasis lokasi yang dirancang khusus untuk mendukung perkembangan usaha skala menengah.",
+        "button1": "Coba GEARS",
+        "button2": "Lihat Use Case"
+    },
+    "description": "GEARS membantu bisnis Anda dalam memahami pasar, meningkatkan efisiensi, dan membuat keputusan strategis yang tepat.",
+    "usecase": {
+        "title": "Lihat Use Case Penggunaan GEARS",
+        "other": {
+            "desc": "Belum menemukan use case sesuai kebutuhan Anda?",
+            "button": "Kirim Saran"
+        }
+    },
+    "contact_us": {
+        "title": "Bergabung dengan GEARS untuk Operasional Bisnis yang Lebih Efektif",
+        "desc": "Coba GEARS sekarang untuk mulai memaksimalkan potensi bisnis Anda.",
+        "button": "Coba GEARS"
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Kelola Sistem Terintegrasi Berbasis Geospasial untuk Bisnis F&B Anda",
+        "subtitle": "Nikmati kemudahan dalam pencatatan pesanan, pengelolaan bahan baku, dan analisis kompetitor berdasarkan lokasi atau cabang untuk bisnis F&B.",
+        "button1": "Coba GEARS",
+        "button2": "Lihat Use Case"
+    },
+    "description": "GEARS mempermudah bisnis F&B Anda dalam pencatatan pesanan, pengelolaan bahan baku, dan laporan keuangan sehingga dapat meningkatkan efisiensi serta layanan kepada pelanggan Anda.",
+    "usecase": {
+        "title": "Lihat Use Case Penggunaan GEARS",
+        "other": {
+            "desc": "Belum menemukan use case sesuai kebutuhan Anda?",
+            "button": "Kirim Saran"
+        }
+    },
+    "contact_us": {
+        "title": "Kembangkan Bisnis Anda di Industri F&B",
+        "desc": "Coba GEARS sekarang untuk mengintegrasikan sistem operasional bisnis F&B Anda.",
+        "button": "Coba GEARS"
+    }
+}

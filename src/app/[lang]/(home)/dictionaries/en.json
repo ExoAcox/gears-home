@@ -1,0 +1,90 @@
+{
+    "hero": {
+        "button1": "Try GEARS",
+        "button2": "Learn More"
+    },
+    "solution": {
+        "title": "Solutions for Various Industries"
+    },
+    "capability": {
+        "title": "Key Services and Features",
+        "contents": [
+            {
+                "title": "Insightful Analytics",
+                "desc": "Provides market analysis to support data-driven decision-making and business strategy development."
+            },
+            {
+                "title": "Integrated Data Inventory",
+                "desc": "Provides location-based data by integrating information from various sources to ensure comprehensiveness and accuracy."
+            },
+            {
+                "title": "Interactive Map Services",
+                "desc": "Simplifies navigation and location information access to meet strategic business needs."
+            }
+        ]
+    },
+    "reason": {
+        "title": "Benefits of Using GEARS",
+        "contents": [
+            {
+                "title": "Optimizing Business Operations",
+                "desc": "Improves operational efficiency throughout the entire business process."
+            },
+            {
+                "title": "Flexible Implementation",
+                "desc": "Suitable for businesses of all sizes, from medium enterprises to corporations and government."
+            },
+            {
+                "title": "Credible Data & Informations",
+                "desc": "Secure access to credible information supported by professional experts."
+            }
+        ]
+    },
+    "contact_us": {
+        "title": "Accelerate Your Business Growth",
+        "desc": "Experience GEARS firsthand—get a free trial now.",
+        "button": "Try GEARS"
+    },
+    "faq": [
+        {
+            "title": "What is GEARS?",
+            "desc": "GEARS is a service that provides geospatial analytics solutions, recommendations, and support systems to assist in developing geospatial or map-based businesses through tools, data, and APIs."
+        },
+        {
+            "title": "What are geospatial analytics and recommendation services?",
+            "desc": "Geospatial analytics and recommendation services provide insights and data-driven information using location data. The system analyzes patterns and relationships between locations to support better decision-making in business, urban planning, marketing, and risk management."
+        },
+        {
+            "title": "How does GEARS work?",
+            "desc": "We collect and analyze location data such as maps, satellite images, GPS, and socio-economic data to identify patterns or trends. Using analytics algorithms and machine learning, the system provides the best recommendations for strategic decisions, such as the ideal location for a new store or areas that need attention in infrastructure planning."
+        },
+        {
+            "title": "What are the main benefits of GEARS?",
+            "desc": "More effective decision-making. Businesses or governments can make more comprehensive, data-driven decisions by understanding spatial data."
+        },
+        {
+            "title": "How does GEARS help my business?",
+            "desc": "We collect data from various trusted and accurate sources and can enhance it with your business data. We process and present this data through an application or service that supports more effective business planning and decision-making."
+        },
+        {
+            "title": "Would you be able to customize GEARS services to meet my business needs?",
+            "desc": "Yes, we provide solutions like business location analysis, infrastructure planning, or market analysis based on your needs. The system can be customized according to your data and analytical goals."
+        },
+        {
+            "title": "Can GEARS provide geospatial data for specific areas?",
+            "desc": "Yes, most geospatial analytics service providers can deliver data for specific areas through open datasets such as government data or subscription-based services with more detailed information."
+        },
+        {
+            "title": "What sets GEARS apart from other geospatial services?",
+            "desc": "We don't just analyze spatial data; we integrate intelligent algorithms and machine learning to provide actionable recommendations. GEARS also offers a recommendation service that gives deeper insights to support location-based decision-making."
+        },
+        {
+            "title": "How can I subscribe to GEARS?",
+            "desc": "Please fill out and complete your information here. We will contact you shortly."
+        },
+        {
+            "title": "Can I try GEARS for free with a consultation?",
+            "desc": "Yes, please fill out and complete your information here. We will contact you shortly."
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Grow Your Business with Geospatial-Based Solutions",
+        "subtitle": "Achieve greater efficiency and scalable growth with specialized location-based solutions for medium-scale enterprises.",
+        "button1": "Try GEARS",
+        "button2": "See Use Case"
+    },
+    "description": "GEARS helps your business understand the market, improve efficiency, and make the right strategic decisions.",
+    "usecase": {
+        "title": "Explore GEARS Use Cases",
+        "other": {
+            "desc": "Still searching for a relevant use case?",
+            "button": "Submit Your Suggestion"
+        }
+    },
+    "contact_us": {
+        "title": "Collaborate with GEARS for Smarter Business Operations",
+        "desc": "Start using GEARS today to unlock your business’s full potential.",
+        "button": "Try GEARS"
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "hero": {
+        "title": "Temukan Peluang Lebih Besar dengan Data dan Analisis dari GEARS",
+        "subtitle": "Tentang GEARS"
+    },
+    "description": "GEARS menghubungkan bisnis atau organisasi Anda dengan informasi berupa data berbasis geospasial yang komprehensif untuk mendukung pembuatan keputusan strategis terbaik.",
+    "capability": {
+        "title": "Maksimalkan Kapabilitas dan Solusi GEARS",
+        "desc": "Manfaatkan kapabilitas GEARS sebagai solusi untuk memahami pasar, meningkatkan efisiensi operasional, dan menciptakan strategi berbasis data geospasial yang komprehensif sesuai dengan kebutuhan bisnis atau organisasi Anda.",
+        "contents": [
+            {
+                "title": "Analisis Komprehensif",
+                "desc": "Menyediakan analisis market sebagai faktor pendukung pengambilan keputusan berbasis data dan penyusunan strategi bisnis."
+            },
+            {
+                "title": "Data Inventory Terintegrasi",
+                "desc": "Menyajikan data berbasis lokasi. Mengintegrasikan data dari berbagai sumber untuk menghasilkan data yang lengkap dan akurat."
+            },
+            {
+                "title": "Layanan Peta Interaktif",
+                "desc": "Memudahkan navigasi dan akses informasi lokasi untuk memenuhi kebutuhan bisnis yang strategis."
+            }
+        ]
+    },
+    "impact": {
+        "title": "Dampak Sosial dari GEARS",
+        "contents": [
+            {
+                "title": "Mendukung Pertumbuhan Usaha Menengah",
+                "desc": "Temukan lokasi strategis dan tingkatkan efisiensi operasional usaha menengah Anda."
+            },
+            {
+                "title": "Mengurangi Emisi Karbon Hingga 15%",
+                "desc": "Optimasi rute distribusi untuk mengurangi emisi karbon dan efisiensi proses pengiriman."
+            },
+            {
+                "title": "Mendukung Perencanaan Wilayah",
+                "desc": "Realisasikan pembangunan wilayah yang lebih efisien dan berkelanjutan dengan perencanaan berbasis data geospasial."
+            }
+        ]
+    },
+    "join_us": {
+        "title": "Gabung Bersama GEARS untuk Operasional Bisnis yang Lebih Efisien",
+        "desc": "Coba GEARS sekarang dan dapatkan solusi terbaik untuk bisnis Anda.",
+        "button": "Coba GEARS"
+    }
+}

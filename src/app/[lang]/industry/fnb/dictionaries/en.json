@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Leverage Geospatial-Based Integrated Systems for Your F&B Business",
+        "subtitle": "Track customer orders, manage resources, and get competitor analysis based on the location or branch of your F&B businesses.",
+        "button1": "Try GEARS",
+        "button2": "See Use Case"
+    },
+    "description": "GEARS makes it easier for your F&B business to manage order tracking, inventory, and financial reports, enhancing efficiency and improving customer service.",
+    "usecase": {
+        "title": "Explore GEARS Use Cases",
+        "other": {
+            "desc": "Still searching for a relevant use case?",
+            "button": "Submit Your Suggestion"
+        }
+    },
+    "contact_us": {
+        "title": "Grow Your Business in the F&B Industry",
+        "desc": "Try GEARS now for a fully integrated operational system for your F&B business.",
+        "button": "Try GEARS"
+    }
+}

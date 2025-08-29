@@ -1,0 +1,66 @@
+{
+    "hero": {
+        "title": "Optimalisasi Manajemen Inventori Menggunakan Data POI dan Data Inventori",
+        "desc": "Memanfaatkan data Points of Interest (POI) dan inventori berbasis geospasial untuk mengoptimalkan distribusi stok, mengurangi overstocking, dan memastikan ketepatan pengiriman."
+    },
+    "challenge": {
+        "title": "Mengelola inventori secara efisien untuk menghindari overstocking dan kekurangan stok.",
+        "contents": [
+            {
+                "title": "Kelebihan dan Kekurangan Stok",
+                "desc": "Distribusi barang yang tidak optimal menyebabkan stok berlebih di beberapa gudang dan kekurangan di lainnya."
+            },
+            {
+                "title": "Distribusi Stok yang Tidak Merata",
+                "desc": "Penyimpanan barang yang tidak sesuai dengan lokasi permintaan menyebabkan ketidakseimbangan supply chain."
+            },
+            {
+                "title": "Kesulitan Memantau Inventori Secara Real-Time",
+                "desc": "Tanpa sistem pemantauan yang akurat, perusahaan kesulitan mengontrol tingkat persediaan secara tepat waktu."
+            },
+            {
+                "title": "Keterlambatan Pengiriman Barang",
+                "desc": "Stok yang tidak sesuai dengan permintaan menghambat pemenuhan pesanan dan menurunkan kepuasan pelanggan."
+            }
+        ]
+    },
+    "solution": {
+        "title": "Integrasi data POI dan inventori berbasis GIS untuk optimalisasi distribusi stok.",
+        "contents": [
+            {
+                "title": "Analisis Permintaan Berbasis Data POI",
+                "desc": "GEARS menggunakan data POI untuk mengidentifikasi titik-titik permintaan utama berdasarkan lokasi toko, pelanggan, dan pusat distribusi. Dengan data ini, perusahaan dapat menyesuaikan persediaan agar lebih dekat dengan area berpermintaan tinggi."
+            },
+            {
+                "title": "Optimasi Distribusi Stok dengan GIS",
+                "desc": "Dengan memetakan ketersediaan barang di setiap gudang menggunakan GIS, perusahaan dapat mengalokasikan stok lebih efisien. Sistem ini juga memberikan rekomendasi realokasi stok antar gudang untuk menghindari overstocking atau kekurangan barang."
+            },
+            {
+                "title": "Pemantauan Stok Secara Real-Time",
+                "desc": "GEARS mengintegrasikan data inventori dengan sensor IoT dan dashboard GIS untuk memberikan visibilitas real-time terhadap tingkat persediaan. Hal ini memungkinkan respons cepat terhadap perubahan permintaan dan memastikan distribusi barang yang lebih akurat."
+            }
+        ]
+    },
+    "result": {
+        "title": "Peningkatan efisiensi inventori dan pengurangan biaya operasional.",
+        "contents": [
+            {
+                "title": "Pengurangan Overstocking dan Kekurangan Stok (↓35%)",
+                "desc": "Distribusi stok lebih akurat berdasarkan pola permintaan di berbagai lokasi."
+            },
+            {
+                "title": "Peningkatan Efisiensi Distribusi (↑40%)",
+                "desc": "Alokasi barang yang lebih strategis mengurangi jarak tempuh distribusi dan mempercepat pengiriman."
+            },
+            {
+                "title": "Ketepatan Pemenuhan Pesanan (↑30%)",
+                "desc": "Pemantauan stok yang lebih baik memungkinkan perusahaan memenuhi pesanan lebih cepat dan meningkatkan kepuasan pelanggan."
+            }
+        ]
+    },
+    "contact_us": {
+        "title": "Siap menemukan peluang baru dan tumbuh bersama?",
+        "desc": "Hubungi kami untuk konsultasi atau melihat demo dari solusi GEARS.",
+        "button": "Kirim Permintaan"
+    }
+}

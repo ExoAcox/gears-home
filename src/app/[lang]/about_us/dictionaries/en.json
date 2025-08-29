@@ -1,0 +1,47 @@
+{
+    "hero": {
+        "title": "Discover Greater Opportunities with Data and Analytics from GEARS",
+        "subtitle": "About GEARS"
+    },
+    "description": "GEARS connects your business or organization with comprehensive geospatial data to support the best strategic decision-making.",
+    "capability": {
+        "title": "Maximize GEARS Capabilities and Solutions",
+        "desc": "Leverage GEARS' capabilities as a solution to understand the market, improve operational efficiency, and create comprehensive geospatial data-driven strategies tailored to the needs of your business or organization.",
+        "contents": [
+            {
+                "title": "Insightful Analytics",
+                "desc": "Provides market analysis to support data-driven decision-making and business strategy development."
+            },
+            {
+                "title": "Integrated Data Inventory",
+                "desc": "Provides location-based data by integrating information from various sources to ensure comprehensiveness and accuracy."
+            },
+            {
+                "title": "Interactive Map Services",
+                "desc": "Simplifies navigation and location information access to meet strategic business needs."
+            }
+        ]
+    },
+    "impact": {
+        "title": "Social Impacts from GEARS",
+        "contents": [
+            {
+                "title": "Supporting the Growth of Medium Enterprises",
+                "desc": "Discover strategic locations and enhance the operational efficiency of your medium-sized business."
+            },
+            {
+                "title": "Reducing Carbon Emissions by Up to 15%",
+                "desc": "Optimize distribution routes to reduce carbon emissions and increase shipping process efficiency."
+            },
+            {
+                "title": "Supporting Regional Planning",
+                "desc": "Achieve more efficient and sustainable regional development through geospatial data-based planning."
+            }
+        ]
+    },
+    "join_us": {
+        "title": "Join GEARS for More Efficient Business Operations",
+        "desc": "Try GEARS now to find the best solutions for your business.",
+        "button": "Try GEARS"
+    }
+}

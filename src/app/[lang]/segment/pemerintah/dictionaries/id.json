@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Dapatkan Data Komprehensif untuk Pengambilan Kebijakan yang Tepat",
+        "subtitle": "Tingkatkan kualitas pelayanan publik, pengelolaan sumber daya, dan perencanaan wilayah dengan data akurat untuk pembangunan berkelanjutan.",
+        "button1": "Coba GEARS",
+        "button2": "Lihat Use Case"
+    },
+    "description": "GEARS mendukung pemerintah untuk meningkatkan pelayanan publik, optimasi pengelolaan fasilitas publik, dan pengelolaan sumber daya berdasarkan data sehingga pengambilan kebijakan dapat dilakukan dengan tepat serta sesuai kebutuhan masyarakat.",
+    "usecase": {
+        "title": "Lihat Use Case Penggunaan GEARS",
+        "other": {
+            "desc": "Belum menemukan use case sesuai kebutuhan Anda?",
+            "button": "Kirim Saran"
+        }
+    },
+    "contact_us": {
+        "title": "Kolaborasi dengan GEARS untuk Meningkatkan Layanan Publik",
+        "desc": "Coba GEARS sekarang untuk pengambilan keputusan dan kebijakan berbasis data komprehensif.",
+        "button": "Coba GEARS"
+    }
+}

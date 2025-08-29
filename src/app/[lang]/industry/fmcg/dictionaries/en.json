@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Optimize FMCG Sales and Distribution Using Geospatial Data",
+        "subtitle": "Improve operational efficiency, stock management, and get comprehensive sales analysis for FMCG companies.",
+        "button1": "Try GEARS",
+        "button2": "See Use Case"
+    },
+    "description": "GEARS empowers FMCG businesses to manage distribution, centralize stock tracking across locations, optimize sales team performance with real-time insights, and deliver in-depth market trend predictions.",
+    "usecase": {
+        "title": "Explore GEARS Use Cases",
+        "other": {
+            "desc": "Still searching for a relevant use case?",
+            "button": "Submit Your Suggestion"
+        }
+    },
+    "contact_us": {
+        "title": "Expand Your Business in the FMCG Industry",
+        "desc": "Experience GEARS now and begin managing sales and distribution in your FMCG business more efficiently.",
+        "button": "Try GEARS"
+    }
+}

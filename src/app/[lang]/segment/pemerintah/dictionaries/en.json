@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Get Comprehensive Data for Accurate Policy Decision-Making",
+        "subtitle": "Improve public services, resource management, and regional planning using accurate data for sustainable growth.",
+        "button1": "Try GEARS",
+        "button2": "See Use Case"
+    },
+    "description": "GEARS helps the government enhance public services, optimize the management of public facilities, and manage resources with data, ensuring that policy decisions align with community needs.",
+    "usecase": {
+        "title": "Explore GEARS Use Cases",
+        "other": {
+            "desc": "Still searching for a relevant use case?",
+            "button": "Submit Your Suggestion"
+        }
+    },
+    "contact_us": {
+        "title": "Collaborate with GEARS to Enhance Public Services",
+        "desc": "Start using GEARS today for comprehensive, data-based decision-making and policy planning.",
+        "button": "Try GEARS"
+    }
+}

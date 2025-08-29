@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Dapatkan Solusi Berbasis Geospasial untuk Industri Pendidikan",
+        "subtitle": "Kelola administrasi, atur jadwal, dan kehadiran peserta didik di lembaga pendidikan serta platform pembelajaran online dengan lebih mudah.",
+        "button1": "Coba GEARS",
+        "button2": "Lihat Use Case"
+    },
+    "description": "GEARS mendukung lembaga pendidikan dan platform pembelajaran digital dalam mengelola jadwal, kehadiran, serta administrasi peserta didik dengan lebih mudah.",
+    "usecase": {
+        "title": "Lihat Use Case Penggunaan GEARS",
+        "other": {
+            "desc": "Belum menemukan use case sesuai kebutuhan Anda?",
+            "button": "Kirim Saran"
+        }
+    },
+    "contact_us": {
+        "title": "Kembangkan Bisnis Anda di Industri Pendidikan",
+        "desc": "Coba GEARS sekarang untuk pengelolaan industri pendidikan yang lebih baik.",
+        "button": "Coba GEARS"
+    }
+}

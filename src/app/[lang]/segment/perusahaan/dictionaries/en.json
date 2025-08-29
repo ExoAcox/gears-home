@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Enhance Your Corporate Strategy Using Geospatial Insights",
+        "subtitle": "Unlock solutions from market analysis to operational efficiency, empowering data-driven decision-making.",
+        "button1": "Try GEARS",
+        "button2": "See Use Case"
+    },
+    "description": "GEARS provides region-based business solutions and insights to support policy planning and services in optimizing your business operations.",
+    "usecase": {
+        "title": "Explore GEARS Use Cases",
+        "other": {
+            "desc": "Still searching for a relevant use case?",
+            "button": "Submit Your Suggestion"
+        }
+    },
+    "contact_us": {
+        "title": "Make Business Strategy Development Effortless",
+        "desc": "Experience GEARS today and unlock the best solutions for your business.",
+        "button": "Try GEARS"
+    }
+}

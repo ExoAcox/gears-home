@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Optimalkan Layanan Kesehatan dengan Insight Geospasial",
+        "subtitle": "Tingkatkan efisiensi layanan, pengelolaan alat kesehatan, dan pencatatan data pasien.",
+        "button1": "Coba GEARS",
+        "button2": "Lihat Use Case"
+    },
+    "description": "GEARS membantu klinik, rumah sakit, dan distributor alat kesehatan dalam mengelola data serta pembuatan laporan yang komprehensif untuk mendukung proses pengambilan keputusan.",
+    "usecase": {
+        "title": "Lihat Use Case Penggunaan GEARS",
+        "other": {
+            "desc": "Belum menemukan use case sesuai kebutuhan Anda?",
+            "button": "Kirim Saran"
+        }
+    },
+    "contact_us": {
+        "title": "Kembangkan Bisnis Anda di Industri Kesehatan",
+        "desc": "Coba GEARS sekarang untuk membuat pengelolaan industri kesehatan jadi lebih efektif dan efisien.",
+        "button": "Coba GEARS"
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Enhance Healthcare Services Using Geospatial Insights",
+        "subtitle": "Enhance service efficiency, medical equipment management, and record patient data.",
+        "button1": "Try GEARS",
+        "button2": "See Use Case"
+    },
+    "description": "GEARS helps clinics, hospitals, and medical equipment distributors manage data and create comprehensive reports to support decision-making processes.",
+    "usecase": {
+        "title": "Explore GEARS Use Cases",
+        "other": {
+            "desc": "Still searching for a relevant use case?",
+            "button": "Submit Your Suggestion"
+        }
+    },
+    "contact_us": {
+        "title": "Expand Your Business in the Healthcare Industry",
+        "desc": "Start using GEARS to optimize the management of the healthcare industry, making it more efficient and effective.",
+        "button": "Try GEARS"
+    }
+}

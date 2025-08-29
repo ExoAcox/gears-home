@@ -1,0 +1,66 @@
+{
+    "hero": {
+        "title": "Penentuan Rute Pengantaran Paket yang Optimal dengan Route Direction",
+        "desc": "Optimasi rute pengantaran paket berbasis geospasial untuk mengurangi waktu tempuh, biaya operasional, dan meningkatkan ketepatan waktu pengiriman."
+    },
+    "challenge": {
+        "title": "Rute pengiriman yang tidak optimal meningkatkan biaya dan memperlambat pengantaran.",
+        "contents": [
+            {
+                "title": "Biaya Transportasi yang Tinggi",
+                "desc": "Pengiriman tidak efisien menyebabkan pemborosan bahan bakar dan waktu operasional."
+            },
+            {
+                "title": "Keterlambatan Pengiriman",
+                "desc": "Rute yang tidak optimal mengakibatkan pengiriman lebih lama dan risiko keterlambatan."
+            },
+            {
+                "title": "Kemacetan Lalu Lintas",
+                "desc": "Pengemudi sering terjebak macet tanpa solusi alternatif, mengurangi efisiensi operasional."
+            },
+            {
+                "title": "Ketidakpastian Jadwal Pengiriman",
+                "desc": "Variasi kondisi jalan dan lalu lintas menyebabkan ketidakpastian waktu pengantaran."
+            }
+        ]
+    },
+    "solution": {
+        "title": "Optimasi rute pengiriman dengan sistem Route Direction berbasis geospasial.",
+        "contents": [
+            {
+                "title": "Pemanfaatan Algoritma Optimasi Rute",
+                "desc": "Menggunakan algoritma seperti Dijkstra's Algorithm untuk menentukan rute tercepat dengan mempertimbangkan lalu lintas real-time dan jarak tempuh."
+            },
+            {
+                "title": "Integrasi Data Lalu Lintas Real-Time",
+                "desc": "Sistem Route Direction terhubung dengan data lalu lintas untuk menghindari kemacetan dan memberikan jalur alternatif."
+            },
+            {
+                "title": "Pemantauan dan Penyesuaian Rute Secara Dinamis",
+                "desc": "Rute pengiriman dapat diubah secara real-time berdasarkan kondisi jalan dan perubahan lalu lintas."
+            }
+        ]
+    },
+    "result": {
+        "title": "Pengiriman lebih cepat, biaya lebih rendah, dan efisiensi operasional meningkat.",
+        "contents": [
+            {
+                "title": "Pengurangan Waktu dan Biaya Pengiriman (↓20%)",
+                "desc": "Rute optimal menghemat waktu perjalanan dan mengurangi konsumsi bahan bakar."
+            },
+            {
+                "title": "Peningkatan Ketepatan Waktu Pengiriman (↑30%)",
+                "desc": "Pengiriman lebih sesuai jadwal dengan penghindaran kemacetan dan optimasi waktu pengantaran."
+            },
+            {
+                "title": "Fleksibilitas dalam Menanggapi Perubahan (↑40%)",
+                "desc": "Pemantauan dan penyesuaian rute secara dinamis meningkatkan respons terhadap kondisi jalan."
+            }
+        ]
+    },
+    "contact_us": {
+        "title": "Siap menemukan peluang baru dan tumbuh bersama?",
+        "desc": "Hubungi kami untuk konsultasi atau melihat demo dari solusi GEARS.",
+        "button": "Kirim Permintaan"
+    }
+}

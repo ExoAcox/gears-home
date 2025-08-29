@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Leverage Geospatial Solutions to Manage Your Retail Business",
+        "subtitle": "Enhance distribution process efficiency, customer experience, and management with solutions that support retail business growth.",
+        "button1": "Try GEARS",
+        "button2": "See Use Case"
+    },
+    "description": "GEARS supports retail businesses in developing strategies and recommending promotional activities to increase customer loyalty through accurate data insights.",
+    "usecase": {
+        "title": "Explore GEARS Use Cases",
+        "other": {
+            "desc": "Still searching for a relevant use case?",
+            "button": "Submit Your Suggestion"
+        }
+    },
+    "contact_us": {
+        "title": "Take Your Business to the Next Level in the Retail Industry",
+        "desc": "Experience GEARS now for a more efficient and effective way to manage your retail business.",
+        "button": "Try GEARS"
+    }
+}

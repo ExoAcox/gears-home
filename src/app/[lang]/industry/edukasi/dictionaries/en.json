@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Discover Geospatial-Based Solutions to Improve Education Systems",
+        "subtitle": "Manage students' administration, schedule, and attendance more easily at educational institutions and online learning platforms.",
+        "button1": "Try GEARS",
+        "button2": "See Use Case"
+    },
+    "description": "GEARS supports educational institutions and digital learning platforms in efficiently managing schedules, attendance, and student administration.",
+    "usecase": {
+        "title": "Explore GEARS Use Cases",
+        "other": {
+            "desc": "Still searching for a relevant use case?",
+            "button": "Submit Your Suggestion"
+        }
+    },
+    "contact_us": {
+        "title": "Expand Your Business in the Education Industry",
+        "desc": "Start using GEARS now for more efficient management of the education industry.",
+        "button": "Try GEARS"
+    }
+}

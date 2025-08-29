@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Improve Financial System Performance with Geospatial Data",
+        "subtitle": "Enhance security, automation, and data management for banking, insurance, and fintech.",
+        "button1": "Try GEARS",
+        "button2": "See Use Case"
+    },
+    "description": "GEARS helps banking, fintech, and insurance businesses by providing a secure cloud system that automates transaction logging, financial reporting, data analysis, claims management, and customer communication.",
+    "usecase": {
+        "title": "Explore GEARS Use Cases",
+        "other": {
+            "desc": "Still searching for a relevant use case?",
+            "button": "Submit Your Suggestion"
+        }
+    },
+    "contact_us": {
+        "title": "Take Your Business Further in the Financial Industry",
+        "desc": "Start using GEARS now to improve the security of your financial business.",
+        "button": "Try GEARS"
+    }
+}

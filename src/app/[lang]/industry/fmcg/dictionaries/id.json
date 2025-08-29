@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Kelola Penjualan dan Distribusi Bisnis FMCG dengan Data Geospasial",
+        "subtitle": "Tingkatkan efisiensi operasional, manajemen stok, dan analisis penjualan yang komprehensif untuk perusahaan FMCG.",
+        "button1": "Coba GEARS",
+        "button2": "Lihat Use Case"
+    },
+    "description": "GEARS membantu bisnis FMCG dalam mengelola distribusi barang, memantau stok di berbagai lokasi secara terpusat, mengoptimalkan kinerja tim sales dengan laporan real-time, hingga menyajikan prediksi tren pasar secara komprehensif.",
+    "usecase": {
+        "title": "Lihat Use Case Penggunaan GEARS",
+        "other": {
+            "desc": "Belum menemukan use case sesuai kebutuhan Anda?",
+            "button": "Kirim Saran"
+        }
+    },
+    "contact_us": {
+        "title": "Kembangkan Bisnis Anda di Industri FMCG",
+        "desc": "Coba GEARS sekarang untuk mulai mengelola penjualan dan distribusi pada bisnis FMCG Anda dengan lebih mudah.",
+        "button": "Coba GEARS"
+    }
+}

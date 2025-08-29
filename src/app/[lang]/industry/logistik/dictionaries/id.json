@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Temukan Solusi Berbasis Geospasial untuk Operasional Bisnis Logistik Anda",
+        "subtitle": "Mendukung optimalisasi sistem pengelolaan gudang, pengiriman, dan pelacakan barang.",
+        "button1": "Coba GEARS",
+        "button2": "Lihat Use Case"
+    },
+    "description": "GEARS memberikan solusi lengkap untuk bisnis logistik Anda dalam manajemen logistik. Mulai dari pengaturan gudang, pelacakan pengiriman, pengelolaan stok, hingga memastikan pengiriman tepat waktu yang membuat operasional jadi lebih efisien.",
+    "usecase": {
+        "title": "Lihat Use Case Penggunaan GEARS",
+        "other": {
+            "desc": "Belum menemukan use case sesuai kebutuhan Anda?",
+            "button": "Kirim Saran"
+        }
+    },
+    "contact_us": {
+        "title": "Kembangkan Bisnis Anda di Industri Logistik",
+        "desc": "Coba GEARS sekarang untuk meningkatkan efisiensi bisnis logistik Anda.",
+        "button": "Coba GEARS"
+    }
+}

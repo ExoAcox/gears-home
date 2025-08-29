@@ -1,0 +1,21 @@
+{
+    "hero": {
+        "title": "Discover Geospatial Solutions to Optimize Your Logistics Operati",
+        "subtitle": "Support optimizing warehouse management, shipping, and tracking systems.",
+        "button1": "Try GEARS",
+        "button2": "See Use Case"
+    },
+    "description": "GEARS offers integrated solutions for logistics management, handling everything from warehouse organization and shipment tracking to inventory management and ensuring punctual deliveries, making your operations more efficient.",
+    "usecase": {
+        "title": "Explore GEARS Use Cases",
+        "other": {
+            "desc": "Still searching for a relevant use case?",
+            "button": "Submit Your Suggestion"
+        }
+    },
+    "contact_us": {
+        "title": "Expand Your Business in the Logistics Industry",
+        "desc": "Start using GEARS now to optimize the efficiency of your logistics business.",
+        "button": "Try GEARS"
+    }
+}

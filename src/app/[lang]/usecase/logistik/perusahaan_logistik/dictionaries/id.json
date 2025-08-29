@@ -1,0 +1,66 @@
+{
+    "hero": {
+        "title": "Optimasi Rute Pengiriman untuk Efisiensi Operasional",
+        "desc": "Menggunakan teknologi GIS dan algoritma optimasi rute untuk mengurangi biaya operasional, mempercepat pengiriman, dan meningkatkan kepuasan pelanggan."
+    },
+    "challenge": {
+        "title": "Menekan biaya operasional akibat rute pengiriman yang tidak efisien.",
+        "contents": [
+            {
+                "title": "Rute Tidak Optimal",
+                "desc": "Pengemudi menentukan rute secara manual tanpa mempertimbangkan kondisi lalu lintas real-time."
+            },
+            {
+                "title": "Tingginya Biaya Operasional",
+                "desc": "Konsumsi bahan bakar meningkat akibat jarak tempuh yang lebih jauh dan waktu tempuh yang lama."
+            },
+            {
+                "title": "Pengiriman Terlambat",
+                "desc": "Ketidakakuratan rute menyebabkan keterlambatan pengiriman dan ketidakpuasan pelanggan."
+            },
+            {
+                "title": "Kurangnya Pemantauan Armada",
+                "desc": "Tidak adanya sistem pemantauan real-time membuat pengelolaan armada menjadi kurang efisien."
+            }
+        ]
+    },
+    "solution": {
+        "title": "Optimasi rute berbasis GIS untuk efisiensi waktu dan biaya.",
+        "contents": [
+            {
+                "title": "Analisis Jaringan Jalan untuk Rute yang Lebih Efisien",
+                "desc": "Menggunakan data geospasial untuk memetakan jaringan jalan, memperhitungkan faktor lalu lintas, kemacetan, dan cuaca. Dengan pemetaan ini, perusahaan dapat menghindari rute yang tidak efisien dan memilih jalur terbaik untuk armada pengiriman."
+            },
+            {
+                "title": "Optimasi Rute Otomatis dengan Algoritma Cerdas",
+                "desc": "Menerapkan algoritma optimasi rute seperti Vehicle Routing Problem (VRP) dan Traveling Salesman Problem (TSP) yang mempertimbangkan jarak, waktu tempuh, kapasitas kendaraan, dan batasan pengiriman. Hal ini memastikan setiap armada memiliki rute paling efisien untuk mengurangi biaya operasional."
+            },
+            {
+                "title": "Pemantauan Real-Time dan Pembaruan Dinamis",
+                "desc": "Mengintegrasikan teknologi GPS dengan sistem pemantauan real-time untuk memberikan visibilitas penuh terhadap armada. Sistem ini memungkinkan pembaruan rute secara dinamis berdasarkan perubahan kondisi lalu lintas, cuaca, atau kendala di lapangan, sehingga pengiriman tetap optimal."
+            }
+        ]
+    },
+    "result": {
+        "title": "Optimasi rute berbasis GIS untuk efisiensi waktu dan biaya.",
+        "contents": [
+            {
+                "title": "Biaya Operasional Berkurang 25%",
+                "desc": "Optimasi rute mengurangi konsumsi bahan bakar dan waktu tempuh."
+            },
+            {
+                "title": "Ketepatan Pengiriman Meningkat 40%",
+                "desc": "Rute yang lebih efisien memastikan barang sampai tepat waktu."
+            },
+            {
+                "title": "Efisiensi Armada Naik 30%",
+                "desc": "Pemantauan real-time memungkinkan penggunaan kendaraan yang lebih optimal."
+            }
+        ]
+    },
+    "contact_us": {
+        "title": "Siap menemukan peluang baru dan tumbuh bersama?",
+        "desc": "Hubungi kami untuk konsultasi atau melihat demo dari solusi GEARS.",
+        "button": "Kirim Permintaan"
+    }
+}

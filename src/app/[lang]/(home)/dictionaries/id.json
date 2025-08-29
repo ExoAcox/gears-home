@@ -1,0 +1,90 @@
+{
+    "hero": {
+        "button1": "Coba GEARS",
+        "button2": "Pelajari"
+    },
+    "solution": {
+        "title": "Solusi Berdasarkan Industri"
+    },
+    "capability": {
+        "title": "Layanan dan Fitur Unggulan",
+        "contents": [
+            {
+                "title": "Analisis Komprehensif",
+                "desc": "Menyediakan analisis market sebagai faktor pendukung pengambilan keputusan berbasis data dan penyusunan strategi bisnis."
+            },
+            {
+                "title": "Data Inventory Terintegrasi",
+                "desc": "Menyajikan data berbasis lokasi. Mengintegrasikan data dari berbagai sumber untuk menghasilkan data yang lengkap dan akurat."
+            },
+            {
+                "title": "Layanan Peta Interaktif",
+                "desc": "Memudahkan navigasi dan akses informasi lokasi untuk memenuhi kebutuhan bisnis yang strategis."
+            }
+        ]
+    },
+    "reason": {
+        "title": "Manfaat Menggunakan GEARS",
+        "contents": [
+            {
+                "title": "Menyederhanakan Operasional Bisnis",
+                "desc": "Proses operasional bisnis dari awal hingga akhir jadi lebih efisien."
+            },
+            {
+                "title": "Penerapan yang Fleksibel",
+                "desc": "Dapat diterapkan di berbagai skala bisnis mulai dari menengah, korporasi, hingga pemerintahan."
+            },
+            {
+                "title": "Data & Informasi Kredibel",
+                "desc": "Akses aman ke informasi kredibel dan didukung tenaga ahli profesional."
+            }
+        ]
+    },
+    "contact_us": {
+        "title": "Kembangkan Bisnis Anda Bersama Kami",
+        "desc": "Dapatkan informasi selengkapnya dengan coba gratis GEARS.",
+        "button": "Coba GEARS"
+    },
+    "faq": [
+        {
+            "title": "Apa itu GEARS?",
+            "desc": "GEARS adalah layanan yang menawarkan solusi geospasial analitik, recommendation dan support system untuk membantu pengembangan bisnis dan aplikasi pengguna berbasis geospatial atau maps dalam bentuk seperti Tools, Data, dan API."
+        },
+        {
+            "title": "Apa itu layanan geospasial analitik dan recommendation?",
+            "desc": "Layanan geospasial analitik dan recommendation adalah sistem yang menggunakan analisis data berbasis lokasi (geospasial) untuk memberikan wawasan dan rekomendasi berbasis data. Sistem ini menganalisis pola spasial, hubungan antar lokasi, dan faktor-faktor terkait lainnya untuk menghasilkan rekomendasi yang dapat membantu pengambilan keputusan yang lebih baik di berbagai bidang seperti bisnis, perencanaan kota, pemasaran, dan manajemen risiko."
+        },
+        {
+            "title": "Bagaimana GEARS bekerja?",
+            "desc": "Kami mengumpulkan dan menganalisis data berbasis lokasi (seperti peta, citra satelit, data GPS, data sosial-ekonomi) untuk menemukan pola atau tren tertentu. Dengan menggunakan algoritma analitik dan pembelajaran mesin, sistem kemudian menghasilkan rekomendasi atau pilihan terbaik untuk keputusan strategis. Misalnya, rekomendasi lokasi terbaik untuk membuka toko baru, atau area yang membutuhkan perhatian dalam perencanaan infrastruktur."
+        },
+        {
+            "title": "Apa manfaat utama dari GEARS?",
+            "desc": "Pengambilan Keputusan yang Lebih Baik: Dengan memahami data spasial, perusahaan atau pemerintah dapat membuat keputusan yang lebih informasional dan berbasis data. "
+        },
+        {
+            "title": "Bagaimana GEARS membantu bisnis saya?",
+            "desc": "Kami mengumpulkan data dari berbagai sumber yang terpercaya dan akurat ditambah kami dapat memperkayanya dari data bisnis yang anda miliki. Kami mengolahnya dan menampilkan kepada anda dalam bentuk tampilan aplikasi atau service yang dapat membantu proses perencanaan bisnis dan pengambilan keputusan yang lebih baik."
+        },
+        {
+            "title": "Apakah layanan GEARS ini dapat disesuaikan dengan kebutuhan spesifik saya?",
+            "desc": "Ya, kami menawarkan solusi yang dapat disesuaikan dengan kebutuhan spesifik Anda, baik itu untuk analisis lokasi bisnis, perencanaan infrastruktur, atau analisis pasar. Sistem ini dapat disesuaikan dengan jenis data yang Anda miliki dan tujuan analitik yang Anda inginkan."
+        },
+        {
+            "title": "Apakah GEARS bisa mendapatkan data geospasial untuk wilayah tertentu?",
+            "desc": "Ya, sebagian besar penyedia layanan geospasial analitik dapat memberikan data spesifik untuk wilayah tertentu, baik melalui dataset terbuka (seperti data pemerintah) atau melalui layanan berlangganan yang lebih spesifik."
+        },
+        {
+            "title": "Apa yang membedakan GEARS dari alat geospasial biasa?",
+            "desc": "Layanan geospasial analitik dan recommendation tidak hanya menganalisis data spasial, tetapi juga mengintegrasikan algoritma cerdas dan pembelajaran mesin untuk memberikan rekomendasi yang dapat langsung diimplementasikan. Alat geospasial biasa, seperti SIG, umumnya hanya menyediakan pemetaan dan visualisasi data, sedangkan layanan recommendation memberikan wawasan lebih dalam yang dapat mendukung pengambilan keputusan berbasis lokasi."
+        },
+        {
+            "title": "Bagaimana cara berlangganan layanan GEARS?",
+            "desc": "Bisa, silakan isi dan lengkapi data Anda di sini. Kami akan segera menghubungi Anda."
+        },
+        {
+            "title": "Apakah saya bisa coba GEARS terlebih dahulu secara gratis disertai konsultasi?",
+            "desc": "Bisa, silakan isi dan lengkapi data Anda di sini. Kami akan segera menghubungi Anda."
+        }
+    ]
+}
